@@ -2,26 +2,26 @@ import argparse
 
 def create_ansible_variable_file(filename, db_host, db_port, web_server):
     variable_content = f"""
-    ---
-    # Simple Ansible Variables
-    # General Settings
-    app_name: "MyApp"
-    app_version: "1.0.0"
-    
-    # Database Settings
-    db_host: "{db_host}"
-    db_port: "{db_port}"
-    db_name: "myapp_db"
-    db_user: "myapp_user"
-    db_password: "secure_password"
-    
-    # Web server settings
-    web_server: "{web_server}"
-    web_server_port: 80
-    
-    # Other settings
-    debug_mode: true
-    """
+---
+# Simple Ansible Variables
+# General Settings
+app_name: "MyApp"
+app_version: "1.0.0"
+
+# Database Settings
+db_host: "{db_host}"
+db_port: "{db_port}"
+db_name: "myapp_db"
+db_user: "myapp_user"
+db_password: "secure_password"
+
+# Web server settings
+web_server: "{web_server}"
+web_server_port: 80
+
+# Other settings
+debug_mode: true
+"""
     with open(filename,'w') as file:
         file.write(variable_content.strip())
 
