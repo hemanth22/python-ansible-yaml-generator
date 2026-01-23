@@ -36,3 +36,12 @@ jobs:
     - name: read the yaml file
       run: |
         python -c "print(open('sample_vars.yml').read())"
+
+    - name: Run the python to generate ansible yaml
+      run: |
+        python ansible_yaml_generator.py --package "app-fxfx-release-26.01-b123456-20260123-6s51gv6ds"
+
+    - name: read the yaml file
+      run: |
+        python -c "print(open('output.yaml').read())"
+
